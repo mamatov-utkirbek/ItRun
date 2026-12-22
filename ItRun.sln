@@ -2,6 +2,10 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson_1", "Lesson_1\Lesson_1.csproj", "{960529D4-ABD6-42E0-8698-25794B4F085C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework-1", "Homework-1\Homework-1.csproj", "{5522DAAA-2DDD-456A-955B-7E890D659C89}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson-2", "Lesson-2\Lesson-2.csproj", "{D2257A99-DBC0-412C-84E8-D255AD91DADE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +16,13 @@ Global
 		{960529D4-ABD6-42E0-8698-25794B4F085C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{960529D4-ABD6-42E0-8698-25794B4F085C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{960529D4-ABD6-42E0-8698-25794B4F085C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5522DAAA-2DDD-456A-955B-7E890D659C89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5522DAAA-2DDD-456A-955B-7E890D659C89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5522DAAA-2DDD-456A-955B-7E890D659C89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5522DAAA-2DDD-456A-955B-7E890D659C89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2257A99-DBC0-412C-84E8-D255AD91DADE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2257A99-DBC0-412C-84E8-D255AD91DADE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2257A99-DBC0-412C-84E8-D255AD91DADE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2257A99-DBC0-412C-84E8-D255AD91DADE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
