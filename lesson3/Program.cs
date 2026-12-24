@@ -1,5 +1,5 @@
 ﻿using System;
-namespace Lesson_1
+namespace Lesson3
 {
     class Program
     {
