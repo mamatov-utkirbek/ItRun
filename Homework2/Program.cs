@@ -6,10 +6,10 @@ class Program
     {
         Console.Write("Bведите ваше имя ");
         string ClientName = Console.ReadLine();
-        decimal CashATM = 1500.00m;
+        decimal CashATM = 2000.00m;
         decimal Comission = 0.01m;
         Console.Write("Введите сумму, которую хотите снять: ");
-        int.TryParse(Console.ReadLine(), out int CashOutATM);
+        int.TryParse(Console.ReadLine()!, out int CashOutATM);
         ///int CashOutATM = 786;
         int notes100 = CashOutATM/100;
         int ostatok100 = CashOutATM % 100;
